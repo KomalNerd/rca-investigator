@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Exec(Write-Output)",
+      "Exec(npx tsc)",
+      "Exec(npm run)"
+    ]
+  }
+}
